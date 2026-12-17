@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install --legacy-peer-deps
-      - run: npm run build -- --base=/TEN-REPO-CUA-BAN/
+      - run: npm run build -- --base=/Ky-su-dai-ngan/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
@@ -32,5 +32,4 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-Soạn
-Viết cho Ha Son
+
